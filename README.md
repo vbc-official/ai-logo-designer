@@ -1,12 +1,13 @@
 # AI Logo Designer
 
-> **Thiết kế logo và bộ nhận diện thương hiệu.** - Dành cho **Startup** | Phân nhóm: **Ưu tiên #4 (AI Logo & Branding)** | Danh mục: `Popular, Design, Business`
+> **EN:** Design logos and complete brand identity kits | **VI:** Thiết kế logo và bộ nhận diện thương hiệu
+> **Target Users / Đối tượng:** Startups / Startup | **Group:** Priority #4 (AI Logo & Branding) | **Categories:** `Popular, Design, Business`
 
-Thiết kế logo và bộ nhận diện thương hiệu.
+Design logos and complete brand identity kits. Thiết kế logo và bộ nhận diện thương hiệu.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Khi người dùng cần thiết kế logo mới cho startup, sản phẩm SaaS, thương hiệu F&B, bán lẻ hoặc dự án cá nhân.
 - Khi cần tư vấn lựa chọn loại hình logo (archetype) phù hợp với giai đoạn phát triển và ngân sách nhận diện.
@@ -14,7 +15,7 @@ Thiết kế logo và bộ nhận diện thương hiệu.
 - Khi cần xuất SVG vector cơ bản kèm hướng dẫn kiểm thử kích thước từ favicon 16px đến biển bảng ngoài trời.
 - Khi cần viết prompt chuẩn xác cho công cụ tạo ảnh/vector AI để dựng bản nháp nhanh trước khi thuê designer tinh chỉnh.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Định vị & Chọn Logo Archetype
 2. Thiết kế Cấu trúc Vector & Lưới SVG (SVG/Vector Grid Principles)
@@ -22,30 +23,30 @@ Thiết kế logo và bộ nhận diện thương hiệu.
 4. Ghép cặp Font chữ (Typography Pairing)
 5. Biến thể Đơn sắc & Kiểm thử Khả năng Thu phóng (Scalability Tests)
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-logo-designer/SKILL.md](./skills/ai-logo-designer/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-logo-designer/references/templates.md](./skills/ai-logo-designer/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-logo-designer/SKILL.md](./skills/ai-logo-designer/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-logo-designer/references/templates.md](./skills/ai-logo-designer/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-logo-designer.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-logo-designer/` vào:
+### Antigravity (Plugin)
+Copy `ai-logo-designer/` into your plugins directory / Chép thư mục `ai-logo-designer/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-logo-designer\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-logo-designer/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-logo-designer/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-logo-designer/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

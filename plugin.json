@@ -1,6 +1,6 @@
 {
   "name": "ai-logo-designer",
-  "displayName": "AI Logo Designer - Thiết kế logo và bộ nhận diện thương hiệu",
+  "displayName": "AI Logo Designer - Design logos and complete brand identity kits | Thiết kế logo và bộ nhận diện thương hiệu",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-logo-designer",
   "homepage": "https://github.com/vbc-official/ai-logo-designer",
-  "description": "Thiết kế logo và bộ nhận diện thương hiệu. Dành cho Startup.",
+  "description": "Design logos and complete brand identity kits. Thiết kế logo và bộ nhận diện thương hiệu. Target: Startups / Startup.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi người dùng cần thiết kế logo mới cho startup, sản phẩm SaaS, thương hiệu F&B, bán lẻ hoặc dự án cá nhân",

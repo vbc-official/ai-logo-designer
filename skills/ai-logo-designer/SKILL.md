@@ -14,6 +14,8 @@ metadata:
 
 # AI Logo Designer
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này biến ý tưởng thương hiệu sơ khai thành bản đặc tả thiết kế logo hoàn chỉnh, mã nguồn SVG sạch (hoặc prompt tạo vector chuẩn xác) và bộ nhận diện thương hiệu thu gọn (Brand Mini-Guideline) sẵn sàng đưa vào sản xuất cho startup.
 
 ## Khi nào kích hoạt (When to Use)
