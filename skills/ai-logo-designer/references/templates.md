@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Logo Designer (AI-02)
+# Templates & Worked Example - AI Logo Designer
 
 Tài liệu này cung cấp các mẫu cấu trúc sẵn dùng (copy-ready) và một ví dụ hoàn chỉnh bằng tiếng Việt cho kỹ năng `ai-logo-designer`.
 
@@ -11,7 +11,7 @@ Tài liệu này cung cấp các mẫu cấu trúc sẵn dùng (copy-ready) và 
 
 ## 1. Concept & Archetype
 - **Archetype**: [Combination Mark / Wordmark / Abstract Mark / Lettermark / Emblem]
-- **Ý tưởng cốt lõi**: [Mô tả 2–3 câu về biểu tượng và thông điệp thương hiệu]
+- **Ý tưởng cốt lõi**: [Mô tả 2-3 câu về biểu tượng và thông điệp thương hiệu]
 - **Lưới vector (Grid)**: Khung `100x100` (hoặc `512x512`), nét cơ sở `8px`.
 - **Clear Space**: Tối thiểu `[X]` ở 4 cạnh (`X` = chiều cao ký tự đầu tiên của wordmark).
 - **Kích thước tối thiểu**: Digital `24px` (icon) / `100px` (full logo); In ấn `15mm`.
@@ -25,8 +25,8 @@ Tài liệu này cung cấp các mẫu cấu trúc sẵn dùng (copy-ready) và 
 | Neutral Light | [Tên] | `#F9FAFB` | `249, 250, 251` | `2, 1, 1, 0` | Nền sáng |
 
 ## 3. Typography Pairing
-- **Display / Logo**: `[Font Name]` (Weight: 600–700, Tracking: `-0.02em`)
-- **Body / UI**: `[Font Name]` (Weight: 400–500, Line-height: `1.5`)
+- **Display / Logo**: `[Font Name]` (Weight: 600-700, Tracking: `-0.02em`)
+- **Body / UI**: `[Font Name]` (Weight: 400-500, Line-height: `1.5`)
 
 ## 4. Biến thể & Kiểm thử Thu phóng
 - **Full Color**: Dùng trên nền trắng/sáng.
@@ -52,7 +52,7 @@ Style: Swiss grid geometry, uniform stroke weight, sharp edges, no gradients, no
 ## Worked Example (Tiếng Việt): Startup Công nghệ Nông nghiệp **LúaXanh**
 
 ### 1. Định hướng & Archetype
-- **Đầu vào**: Tên `LúaXanh`, ngành AgriTech (cảm biến IoT cho nông trại), tính cách: Tin cậy – Bền vững – Hiện đại.
+- **Đầu vào**: Tên `LúaXanh`, ngành AgriTech (cảm biến IoT cho nông trại), tính cách: Tin cậy - Bền vững - Hiện đại.
 - **Archetype đề xuất**: **Combination Mark** (Biểu tượng trừu tượng kết hợp Wordmark). Biểu tượng ghép giữa *giọt nước/bông lúa* và *sóng tín hiệu Wi-Fi* đặt trong lưới vuông `100x100`, nét dày đồng nhất `8px`, bỏ chi tiết râu lúa mảnh để không bị bết khi thu nhỏ.
 
 ### 2. Bảng màu & Typography

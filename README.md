@@ -1,6 +1,6 @@
-# AI Logo Designer (`AI-02`)
+# AI Logo Designer
 
-> **Thiết kế logo và bộ nhận diện thương hiệu.** — Dành cho **Startup** | Phân nhóm: **Ưu tiên #4 (AI Logo & Branding)** | Danh mục: `Popular, Design, Business`
+> **Thiết kế logo và bộ nhận diện thương hiệu.** - Dành cho **Startup** | Phân nhóm: **Ưu tiên #4 (AI Logo & Branding)** | Danh mục: `Popular, Design, Business`
 
 Thiết kế logo và bộ nhận diện thương hiệu.
 
@@ -16,17 +16,16 @@ Thiết kế logo và bộ nhận diện thương hiệu.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Full Color**: Bản màu đầy đủ dùng trên nền trắng/sáng.
-2. **Monochrome Black**: Bản 100% đen `#000000` dùng cho hóa đơn nhiệt, dấu mộc, khắc laser.
-3. **Inverted / Reversed**: Bản 100% trắng `#FFFFFF` đặt trên nền màu chủ đạo hoặc nền tối `#111827`.
-4. **Icon-only / Favicon**: Chỉ giữ lại biểu tượng cốt lõi (bỏ tagline và wordmark) cho không gian hẹp.
-5. `16x16px` – `32x32px` (Favicon / Tab trình duyệt): Đường nét còn tách bạch không bị bết dính?
-6. `120x120px` (Avatar mạng xã hội / App icon): Biểu tượng cân đối trong cả khung tròn (Facebook/Zalo) và khung vuông bo góc (iOS/Android)?
+1. Định vị & Chọn Logo Archetype
+2. Thiết kế Cấu trúc Vector & Lưới SVG (SVG/Vector Grid Principles)
+3. Tâm lý học Màu sắc & Hệ màu Đa kênh
+4. Ghép cặp Font chữ (Typography Pairing)
+5. Biến thể Đơn sắc & Kiểm thử Khả năng Thu phóng (Scalability Tests)
 
 ## Tài liệu bên trong
 
-- [skills/ai-logo-designer/SKILL.md](./skills/ai-logo-designer/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-logo-designer/references/templates.md](./skills/ai-logo-designer/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-logo-designer/SKILL.md](./skills/ai-logo-designer/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-logo-designer/references/templates.md](./skills/ai-logo-designer/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -48,5 +47,5 @@ Chép thư mục `skills/ai-logo-designer/` vào thư mục skills tương ứng
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

@@ -12,7 +12,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Logo Designer (AI-02)
+# AI Logo Designer
 
 Kỹ năng này biến ý tưởng thương hiệu sơ khai thành bản đặc tả thiết kế logo hoàn chỉnh, mã nguồn SVG sạch (hoặc prompt tạo vector chuẩn xác) và bộ nhận diện thương hiệu thu gọn (Brand Mini-Guideline) sẵn sàng đưa vào sản xuất cho startup.
 
@@ -31,19 +31,19 @@ Thu thập tối đa 5 thông tin cốt lõi; nếu người dùng bỏ trống,
 1. **Tên thương hiệu & Tagline** *(Bắt buộc)*: Tên chính xác cần hiển thị và khẩu hiệu ngắn (nếu có).
 2. **Ngành nghề & Định vị** *(Default: Công nghệ / Dịch vụ hiện đại, phân khúc trung-cao cấp)*: Giúp xác định tâm lý màu sắc và hình khối.
 3. **Tính cách thương hiệu (3 tính từ)** *(Default: Tin cậy, Tối giản, Linh hoạt)*: Định hướng đường nét (bo góc thân thiện vs. góc cạnh sắc sảo).
-4. **Kênh sử dụng chính** *(Default: Digital-first — Website, App icon, Mạng xã hội, kèm in ấn bao bì cơ bản)*: Quyết định độ chi tiết tối đa của biểu tượng.
+4. **Kênh sử dụng chính** *(Default: Digital-first - Website, App icon, Mạng xã hội, kèm in ấn bao bì cơ bản)*: Quyết định độ chi tiết tối đa của biểu tượng.
 5. **Ràng buộc màu sắc / Kiêng kỵ** *(Default: Không giới hạn; tránh quá 3 màu chủ đạo)*: Màu yêu thích hoặc màu cần tránh theo phong thủy/đối thủ.
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
 
 ### Bước 1: Định vị & Chọn Logo Archetype
-Đánh giá tên thương hiệu (độ dài, khả năng phát âm, ý nghĩa ẩn dụ) để đề xuất 1–2 **Logo Archetypes** tối ưu từ 5 nhóm chuẩn:
+Đánh giá tên thương hiệu (độ dài, khả năng phát âm, ý nghĩa ẩn dụ) để đề xuất 1-2 **Logo Archetypes** tối ưu từ 5 nhóm chuẩn:
 
-- **Wordmark (Logotype)**: Chỉ dùng chữ cách điệu — phù hợp tên ngắn, độc đáo (3–8 ký tự), giúp người xem nhớ mặt chữ ngay lập tức.
-- **Lettermark (Monogram)**: Chữ cái viết tắt (2–4 ký tự) — tối ưu khi tên thương hiệu dài hoặc gồm nhiều từ ghép.
-- **Pictorial Mark**: Biểu tượng hình học/vật thể dễ nhận diện — rất tốt cho app icon khi thương hiệu đã có độ phủ nhất định.
-- **Abstract Mark**: Hình khối trừu tượng truyền tải giá trị cốt lõi — lý tưởng cho startup công nghệ/đa ngành cần tính độc bản cao.
-- **Emblem / Combination Mark**: Kết hợp biểu tượng + chữ (hoặc đóng khung) — linh hoạt nhất cho startup mới gia nhập thị trường vì tách rời được khi cần.
+- **Wordmark (Logotype)**: Chỉ dùng chữ cách điệu - phù hợp tên ngắn, độc đáo (3-8 ký tự), giúp người xem nhớ mặt chữ ngay lập tức.
+- **Lettermark (Monogram)**: Chữ cái viết tắt (2-4 ký tự) - tối ưu khi tên thương hiệu dài hoặc gồm nhiều từ ghép.
+- **Pictorial Mark**: Biểu tượng hình học/vật thể dễ nhận diện - rất tốt cho app icon khi thương hiệu đã có độ phủ nhất định.
+- **Abstract Mark**: Hình khối trừu tượng truyền tải giá trị cốt lõi - lý tưởng cho startup công nghệ/đa ngành cần tính độc bản cao.
+- **Emblem / Combination Mark**: Kết hợp biểu tượng + chữ (hoặc đóng khung) - linh hoạt nhất cho startup mới gia nhập thị trường vì tách rời được khi cần.
 
 ### Bước 2: Thiết kế Cấu trúc Vector & Lưới SVG (SVG/Vector Grid Principles)
 - **Hệ lưới cơ sở (Grid System)**:
@@ -88,7 +88,7 @@ Xây dựng bảng màu gồm **1 màu chủ đạo (Primary)**, **1 màu nhấn
 
 Kiểm thử mô phỏng qua **4 mốc kích thước**:
 
-1. `16x16px` – `32x32px` (Favicon / Tab trình duyệt): Đường nét còn tách bạch không bị bết dính?
+1. `16x16px` - `32x32px` (Favicon / Tab trình duyệt): Đường nét còn tách bạch không bị bết dính?
 2. `120x120px` (Avatar mạng xã hội / App icon): Biểu tượng cân đối trong cả khung tròn (Facebook/Zalo) và khung vuông bo góc (iOS/Android)?
 3. `300px` chiều ngang (Header website / Namecard): Chữ phụ/tagline còn đọc được rõ ràng ở khoảng cách nhìn tự nhiên?
 4. Khổ lớn `> 2m` (Billboard / Backdrop sự kiện): Tỷ lệ các mảng khối cân đối, không lộ lỗi lệch lưới?
@@ -99,7 +99,7 @@ Trình bày kết quả theo đúng 6 phần sau để người dùng dễ lưu 
 
 1. **Tóm tắt Định hướng & Archetype đề xuất**
    - Phân tích lý do chọn archetype phù hợp với độ dài tên và ngành hàng.
-   - Đề xuất 2–3 hướng concept ngắn gọn để người dùng chọn trước khi đi sâu.
+   - Đề xuất 2-3 hướng concept ngắn gọn để người dùng chọn trước khi đi sâu.
 2. **Đặc tả Hình khối & Lưới Vector**
    - Tỷ lệ lưới (`100x100` / `512x512`), khoảng trắng an toàn (clear space), kích thước tối thiểu.
    - Kèm mã `<svg>` prototype sạch nếu người dùng cần bản xem trước ngay.
