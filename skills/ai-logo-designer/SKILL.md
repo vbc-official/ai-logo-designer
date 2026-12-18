@@ -1,15 +1,7 @@
 ---
 name: ai-logo-designer
-description: Thiết kế logo và bộ nhận diện thương hiệu mini cho startup và doanh nghiệp mới. Hỗ trợ chọn archetype, bảng màu HEX/RGB/CMYK, ghép cặp font chữ, đặc tả lưới SVG và kiểm thử khả năng thu phóng.
-metadata:
-  code: AI-02
-  title: "AI Logo Designer"
-  group: "Tiềm năng"
-  priority: 4
-  score: 5
-  target_users: "Startup"
-  menu_categories: ["Popular", "Design", "Business"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Logo Designer: Thiết kế logo và bộ nhận diện thương hiệu mini cho startup và doanh nghiệp mới. Hỗ trợ chọn archetype, bảng màu HEX/RGB/CMYK, ghép cặp font chữ, đặc tả lưới SVG và kiểm thử khả năng thu phóng.
 ---
 
 # AI Logo Designer
