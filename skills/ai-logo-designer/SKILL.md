@@ -1,7 +1,7 @@
 ---
 name: ai-logo-designer
 description: >-
-  Use when applying AI Logo Designer: Thiết kế logo và bộ nhận diện thương hiệu mini cho startup và doanh nghiệp mới. Hỗ trợ chọn archetype, bảng màu HEX/RGB/CMYK, ghép cặp font chữ, đặc tả lưới SVG và kiểm thử khả năng thu phóng.
+  Use when you need to design logos and complete brand identity kits | Kích hoạt khi cần thiết kế logo và bộ nhận diện thương hiệu.
 ---
 
 # AI Logo Designer

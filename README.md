@@ -56,6 +56,14 @@ Copy `skills/ai-logo-designer/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Khi cần tư vấn lựa chọn loại hình logo (archetype) phù hợp với giai đoạn phát triển và ngân sách nhận diện"*
 - *"Khi cần chuẩn hóa bảng màu (HEX/RGB/CMYK), cặp font chữ, khoảng trắng an toàn (clear space) và biến thể đơn sắc/âm bản"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Design logos and complete brand identity kits
+- **Target Audience:** Startups
+- **Operating Manual:** See [skills/ai-logo-designer/SKILL.md](./skills/ai-logo-designer/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-logo-designer to design logos and complete brand identity kits."*
+
 ---
 
 ## License / Giấy phép
